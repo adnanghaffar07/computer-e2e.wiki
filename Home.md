@@ -9,11 +9,13 @@ Furthermore, the document offers a step-by-step guide to setting up the project 
 
 ## Prerequisite
 
-NodeJS - v16.17.0 or greater version 
-Cypress - v12.9.0
-Typescript - v5.0.4 or greater version
-Cypress Cucumber Preprocessor (v16.0.3)
-Multiple Cucumber Html Reporter (3.3.0)
+* NodeJS - v16.17.0 or greater version 
+* Cypress - v12.9.0
+* Typescript - v5.0.4 or greater version
+* Cypress Cucumber Preprocessor (v16.0.3)
+* Multiple Cucumber Html Reporter (3.3.0)
+***
+
 
 
 ## Architectural Level Explanation 
@@ -133,3 +135,5 @@ This will run your login.feature test case and output the results to your termin
 
 
 
+
+***
