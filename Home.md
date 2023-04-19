@@ -14,9 +14,6 @@ Furthermore, the document offers a step-by-step guide to setting up the project 
 * Typescript - v5.0.4 or greater version
 * Cypress Cucumber Preprocessor (v16.0.3)
 * Multiple Cucumber Html Reporter (3.3.0)
-***
-
-
 
 ## Architectural Level Explanation 
 ### Project Structure
