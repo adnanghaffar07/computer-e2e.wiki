@@ -73,6 +73,7 @@ Feature: Login functionality
 ```
 6. Save the .feature file.
 7. Inside the step_definitions directory, create a new file with a descriptive name ending in .js. For example, you might name the file login.steps.ts.
+
 ![Screenshot (48)](https://user-images.githubusercontent.com/6964571/232947228-98da9b25-d7b2-49fe-bdb6-a28fead695e1.png)
 
 8. Open the new .js file in your code editor, and write step definitions for your test case using the Cucumber.ts syntax. For example, you might write step definitions that look like this:
@@ -100,21 +101,3 @@ Then('I should be redirected to the dashboard', () => {
 
 This will run your login.feature test case and output the results to your terminal or command prompt.
 `npx cypress run --spec cypress/e2e/features/login.feature`
-
-
-
-
-
-
-
-
-
-
-
-
-
-***
-
-***
-
-***
