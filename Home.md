@@ -58,10 +58,8 @@ That's it! You've now cloned a Git repository, set up a project, and installed a
 ## Writing a Test Case
 1. Open your Cypress project in your preferred code editor.
 2. Navigate to the cypress/e2e/features directory, which is where you will store your test files.
-├── cypress
-│   ├── downloads
-│   ├── e2e
-│   │   ├── features
+![Screenshot (48) - Copy](https://user-images.githubusercontent.com/6964571/232947145-5126b7d7-895a-4ae9-a0ad-7372bd3f3d5b.png)
+
 3. Create a new directory under cypress/e2e/features with a descriptive name for your test feature. For example, if you're testing the login functionality of your application, you might create a directory called login.
 4. Inside the directory, create a new file with a descriptive name ending in .feature. For example, you might name the file login.feature.
 5. Open the new .feature file in your code editor, and write your test case using the Gherkin syntax. For example, you might write a test case that looks like this:
@@ -75,11 +73,8 @@ Feature: Login functionality
 ```
 6. Save the .feature file.
 7. Inside the step_definitions directory, create a new file with a descriptive name ending in .js. For example, you might name the file login.steps.ts.
-├── cypress
-│   ├── downloads
-│   ├── e2e
-│   │   ├── features
-│   │   └── step_definitions
+![Screenshot (48)](https://user-images.githubusercontent.com/6964571/232947228-98da9b25-d7b2-49fe-bdb6-a28fead695e1.png)
+
 8. Open the new .js file in your code editor, and write step definitions for your test case using the Cucumber.ts syntax. For example, you might write step definitions that look like this:
 
 9. Save the .ts file.
